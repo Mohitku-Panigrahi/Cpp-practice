@@ -17,6 +17,14 @@ int main(){
     pos= max_element(vec.begin(),vec.end());
     cout<<"\nThe maxmum element's value: "<<*pos<<endl;
     sort(vec.begin(),vec.end());
-    cout<<"The sorted vec is: "
+    cout<<"The sorted vec is: ";
+    for(pos=vec.begin();pos!= vec.end();pos++)
+        cout<<*pos<<" ";
+    cout<<endl;
+    cout<<"Reverse ord ";
+    pos= find(vec.begin(),vec.end(),0);
+    reverse(pos,vec.end());
+    for(pos=vec.begin();pos!=vec.end();++pos)
+        cout<<*pos<<" ";
 
 }
