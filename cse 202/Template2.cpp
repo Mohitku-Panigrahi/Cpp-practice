@@ -26,5 +26,5 @@ int main(){
     reverse(pos,vec.end());
     for(pos=vec.begin();pos!=vec.end();++pos)
         cout<<*pos<<" ";
-
+    
 }
